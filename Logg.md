@@ -6,3 +6,6 @@ Idag har jag gjort ER-diagram och sållat ut lite idéer som kanske blir för jo
 
 2020-01-30 Dag 3
 Idag har jag skapat databasen, gjort skisser, påbörjat ett login och register system
+
+2020-02-06 Dag 4
+Idag har jag fixat login och register systemen. Har en delete funktion som jag inte vet om den fungerar. Jag har arbetat in sessions så att man inte kan lyckas gå in på sidor utan att vara inloggad.
