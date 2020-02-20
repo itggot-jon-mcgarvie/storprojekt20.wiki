@@ -9,3 +9,6 @@ Idag har jag skapat databasen, gjort skisser, påbörjat ett login och register 
 
 2020-02-06 Dag 4
 Idag har jag fixat login och register systemen. Har en delete funktion som jag inte vet om den fungerar. Jag har arbetat in sessions så att man inte kan lyckas gå in på sidor utan att vara inloggad.
+
+2020-02-20 Dag 5
+Idag har jag fixat delete funktionen, update funktionen är nästan klar. Problemen som uppstod den här lektionen var funktionen som skulle göra att man inte kan gå in på sidor utan att vara inloggad. Problemet var att man inte kunde registrera eller logga in då session[user:id] var nil när man gjorde det. 
