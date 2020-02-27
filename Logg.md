@@ -12,3 +12,6 @@ Idag har jag fixat login och register systemen. Har en delete funktion som jag i
 
 2020-02-20 Dag 5
 Idag har jag fixat delete funktionen, update funktionen är nästan klar. Problemen som uppstod den här lektionen var funktionen som skulle göra att man inte kan gå in på sidor utan att vara inloggad. Problemet var att man inte kunde registrera eller logga in då session[user:id] var nil när man gjorde det. 
+
+2020-02-27 Dag 6
+Idag har jag fått update att fungera. Jag har även påbörjat, eller kanske gjort klart?, en skapa funktion för tabs. Man ska även kunna visa alla tabs. 
