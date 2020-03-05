@@ -15,3 +15,6 @@ Idag har jag fixat delete funktionen, update funktionen är nästan klar. Proble
 
 2020-02-27 Dag 6
 Idag har jag fått update att fungera. Jag har även påbörjat, eller kanske gjort klart?, en skapa funktion för tabs. Man ska även kunna visa alla tabs. 
+
+2020-03-05 Dag 7
+Idag har jag fixat så att man kan skapa och visa tabs. 
