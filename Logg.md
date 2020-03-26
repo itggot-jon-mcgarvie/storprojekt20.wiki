@@ -18,3 +18,6 @@ Idag har jag fått update att fungera. Jag har även påbörjat, eller kanske gj
 
 2020-03-05 Dag 7
 Idag har jag fixat så att man kan skapa och visa tabs. 
+
+2020-03-26 Dag 8
+Idag har jag ändrat på layout i views mappen så att det följer REST. Har fortfarande några förändringar att göra där. Jag har även påbörjat en cooldown funktion. Detta var lite svårt och krävde hela lektionen av tänkande i princip.
