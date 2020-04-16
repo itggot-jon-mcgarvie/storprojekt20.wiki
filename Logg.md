@@ -21,3 +21,6 @@ Idag har jag fixat så att man kan skapa och visa tabs.
 
 2020-03-26 Dag 8
 Idag har jag ändrat på layout i views mappen så att det följer REST. Har fortfarande några förändringar att göra där. Jag har även påbörjat en cooldown funktion. Detta var lite svårt och krävde hela lektionen av tänkande i princip.
+
+2020-04-16 Dag 10 tror jag
+Idag har jag gjort research kring INNER JOIN då jag har hittat problem med koden som jag använder just nu. Jag får också fixa cooldown saken.
