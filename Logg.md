@@ -24,3 +24,6 @@ Idag har jag ändrat på layout i views mappen så att det följer REST. Har for
 
 2020-04-16 Dag 10 tror jag
 Idag har jag gjort research kring INNER JOIN då jag har hittat problem med koden som jag använder just nu. Jag får också fixa cooldown saken.
+
+2020-05-15 Final Day
+Idag är jag klar. Jag inser att jag inte har gjort en cooldown funktion och att jag inte följer REST på login, men jag har gjort på tabs så jag hoppas att det räcker. Börjar ju få slut på tid. 
